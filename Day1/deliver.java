@@ -1,3 +1,5 @@
+package Day1;
+
 import java.util.*;
 
 public class deliver {
@@ -6,10 +8,10 @@ public class deliver {
 
         String zone = sc.next();
         int weight = sc.nextInt();
-        boolean hazardous = sc.nextBoolean();
+        boolean hazard = sc.nextBoolean();
         boolean priority = sc.nextBoolean();
 
-        double rate = 0;
+        int rate = 0;
 
         if (zone.equals("N")) {
             rate = 12;
@@ -24,24 +26,24 @@ public class deliver {
             rate = 18;
         }
 
-        double baseCharge = weight * rate;
+        double base_Charge = weight * rate;
         double heavyFee = 0;
 
         if (weight > 50) {
-            heavyFee = baseCharge * 0.10;
+            heavyFee = base_Charge * 0.10;
         }
 
-        if (hazardous) {
-            baseCharge += 500;
+        if (hazard) {
+            base_Charge += 500;
         }
 
-        double total = baseCharge + heavyFee;
+        double total = base_Charge + heavyFee;
 
         if (priority) {
             total = total * 1.25;
         }
 
-        System.out.println(baseCharge);
+        System.out.println(base_Charge);
         System.out.println(heavyFee);
         System.out.println(total);
 

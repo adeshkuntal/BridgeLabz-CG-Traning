@@ -1,27 +1,33 @@
+package Day1;
+
+import java.util.*;
+
 public class incomeTax {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
         int income = sc.nextInt();
-        double baseTax = 0;
+        double base_tax = 0;
 
         if (income > 300000) {
-            baseTax += (Math.min(income, 700000) - 300000) * 0.05;
+            base_tax += (Math.min(income, 700000) - 300000) * 0.05;
         }
         if (income > 700000) {
-            baseTax += (Math.min(income, 1200000) - 700000) * 0.10;
+            base_tax += (Math.min(income, 1200000) - 700000) * 0.10;
         }
         if (income > 1200000) {
-            baseTax += (income - 1200000) * 0.15;
+            base_tax += (income - 1200000) * 0.15;
         }
 
-        double cess = baseTax * 0.04;
-        double totalTax = baseTax + cess;
-        double netIncome = income - totalTax;
+        double cess = base_tax * 0.04;
+        double total_tax = base_tax + cess;
+        double netIncome = income - total_tax;
 
-        System.out.println(baseTax);
+        System.out.println(base_tax);
         System.out.println(cess);
-        System.out.println(totalTax);
+        System.out.println(total_tax);
         System.out.println(netIncome);
+
+        sc.close();
     }
 }
