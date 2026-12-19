@@ -1,4 +1,4 @@
-﻿# BridgeLabz – CapGemini (CG) Training
+﻿# BridgeLabz –  Capgemini (CG) Training
 ## Day 1 – Programming Exercises
 
 ---
