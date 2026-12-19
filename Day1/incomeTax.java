@@ -23,10 +23,10 @@ public class incomeTax {
         double total_tax = base_tax + cess;
         double netIncome = income - total_tax;
 
-        System.out.println(base_tax);
-        System.out.println(cess);
-        System.out.println(total_tax);
-        System.out.println(netIncome);
+        System.out.println("base tax :" + base_tax);
+        System.out.println("cess :" + cess);
+        System.out.println("total tax :" + total_tax);
+        System.out.println("net income :" + netIncome);
 
         sc.close();
     }
